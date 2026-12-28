@@ -1,0 +1,8 @@
+// The external scanner is tree-sitter-markdown's, built under this grammar's names.
+#define tree_sitter_markdown_external_scanner_create tree_sitter_pandoc_markdown_external_scanner_create
+#define tree_sitter_markdown_external_scanner_destroy tree_sitter_pandoc_markdown_external_scanner_destroy
+#define tree_sitter_markdown_external_scanner_serialize tree_sitter_pandoc_markdown_external_scanner_serialize
+#define tree_sitter_markdown_external_scanner_deserialize tree_sitter_pandoc_markdown_external_scanner_deserialize
+#define tree_sitter_markdown_external_scanner_scan tree_sitter_pandoc_markdown_external_scanner_scan
+
+#include "../../src/markdown/scanner.c"
